@@ -92,7 +92,7 @@ jobs:
       # ignores it, so passing it is dropped rather than left reading like it
       # still decides something.
       - name: Run suite in a FreeBSD VM
-        uses: vmactions/freebsd-vm@811efaaac0668df8bfb8308c3ec997b5ab50037b # v1
+        uses: vmactions/freebsd-vm@ce0e1b31d546d0c27ad43c9ec18f10bca2487915 # v1
         with:
           release: "15.1"
           run: |
